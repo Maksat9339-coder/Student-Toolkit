@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Toolkit</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>
+            <b>Student Toolkit</b>
+            <section class="card">
+                <h2>Калькулятор оценок</h2>
+                <input id="grades" placeholder="5, 4, 3, 5..." type="text">
+                <button id="btn-calc">Посчитать</button>
+                <div id="grades-result" class="result-box"></div>
+            </section>
+            
+            <section class="card">
+                <h2>Конвертер температуры</h2>
+                <input id="temp-value" placeholder="Температура" type="Numbers">
+                <div class="radio-group">
+                    <label><input type="radio" name="temp-dir" value="CtoF" checked>C° to F°</label>
+                    <label><input type="radio" name="temp-dir" value="FtoC">F° to C°</label>
+                </div>
+                <button id="btn-convert">Конвертировать</button>
+                <div id="temp-result" class="result-box"></div>
+            </section>
+
+            <section class="card">
+                <h2>ToDo-список (дела)</h2>
+                <div class="todo-container">
+                    <div class="todo-input-group">
+                        <input type="text" id="todo-input" placeholder="Добавить задачу...">
+                        <button id="add-btn">Добавить</button>
+                    </div>
+                    <ul id="todo-list" class="todo-list"></ul>
+                </div>
+            </section>
+        </h1>
+    </div>
+</body>
+</html>
